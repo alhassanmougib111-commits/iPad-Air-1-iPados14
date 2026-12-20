@@ -23,9 +23,9 @@ Original: iOS 12.5.8
 
 # Source Versions
 - **iOS 12.5.8** - iPad Air 1 - We will take the SEP + Battery and Button Drivers from it
-- 
+  
 - **iPadOS 14.0** - iPad Mini 4 - We will take the Kernel from it
-- 
+  
 - **iPadOS 14.0** - iPad Air 2 - We will take the rest of the Drivers from it
 
 
