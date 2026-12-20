@@ -30,51 +30,95 @@ Original: iOS 12.5.8
 
 
 # Setup
-- Create main folder: **Project**
+- Create main folder: Project
+  
 - Inside it, create 7 folders:
-    - **1_Original_IPSW**
-    - **2_Kernel**
-    - **3_SEP**
-    - **4_Drivers**
-    - **5_Custom_IPSW**
-    - **6_Logs**
-    - **Build**
-- And a file **Notes.txt**
-- Download 3 IPSW files and put them in **1_Original_IPSW**
-- Download **Flash Tool** + extraction tools `ipsw` and `img4`
-- Download **Text Editor**
+  
+    - 1_Original_IPSW
+      
+    - 2_Kernel
+ 
+      
+    - 3_SEP
+ 
+      
+    - 4_Drivers
+ 
+      
+    - 5_Custom_IPSW
+ 
+      
+    - 6_Logs
+ 
+      
+    - 7_builds
+
+
+- Download 3 IPSW files and put them in 1_Original_IPSW
+
+  
+- Download Flash Tool + extraction tools ipsw and img4
+
+  
+- Download Text Editor
 
 # Extract the Kernel
 - Rename the IPSW to `.zip` and extract it
-- Extract the Kernel of **iPadOS 14.0** and put it in **2_Kernel**
+  
+- Extract the Kernel of **iPadOS 14.0** and put it in 2_Kernel
+
+  
 - Extract the Kernel of **iOS 12.5.8** for comparison
 
 # Modify the Kernel
-- Open Kernel files with **Text Editor**
-- Take **iPadOS 14.0** Kernel and edit it:
+- Open Kernel files with Text Editor
+  
+- Take iPadOS 14.0 Kernel and edit it:
+
+  
 - Remove A8 chip support and add A7 chip support
+
+  
 - Edit the Device Tree to accept the old device
+
+  
 - Edit RAM From 2 to 1
-- Save it in **2_Kernel / Kernel_Modified**
-- Write every edit in **Notes.txt**
+
+  
+- Save it in 2_Kernel / Kernel_Modified**
 
 # SEP
 - Take SEP of **iOS 12.5.8** as it is, we won't touch it
+  
 - Put it in **3_SEP**
 
 # Drivers
-- Take Display, Touch and Wi-Fi Drivers from **iPadOS 14.0**
-- Take Battery and Button Drivers from **iOS 12.5.8**
-- Open them with **Text Editor** if they need editing
-- Put them in **4_Drivers**
+- Take Display, Touch and Wi-Fi Drivers from iPadOS 14.0
+
+- Take Battery and Button Drivers from iOS 12.5.8
+
+  
+- Open them with Text Editor if they need editing
+
+  
+- Put them in 4_Drivers
 
 # Build the IPSW
-- Copy IPSW of **iPadOS 14.0** from **1_Original_IPSW** and extract it inside **Build**
-- Copy the Modified Kernel from **2_Kernel / Kernel_Modified** and replace the old Kernel inside **Build**
-- Copy Drivers from **4_Drivers** and replace the old Drivers inside **Build**
-- Copy SEP from **3_SEP** and replace the SEP inside **Build**
-- Select all files inside **Build** > Compress > Rename to `.ipsw`
-- Put the final file `Custom_14.0.ipsw` in **5_Custom_IPSW**
+- Copy IPSW of iPadOS 14.0 from 1_Original_IPSW and extract it inside Build
+
+- Copy the Modified Kernel from 2_Kernel / Kernel_Modified and replace the old Kernel inside Build
+
+
+- Copy Drivers from 4_Drivers and replace the old Drivers inside Build
+
+  
+- Copy SEP from **3_SEP** and replace the SEP inside Build
+
+
+- Select all files inside Build > Compress > Rename to `.ipsw`
+
+
+- Put the final file `Custom_14.0.ipsw` in 5_Custom_IPSW
 
 # Tools
 - Legacy iOS Kit
