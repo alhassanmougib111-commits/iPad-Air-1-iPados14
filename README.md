@@ -22,11 +22,11 @@ Original: iOS 12.5.8
 - RAM: 1GB
 
 # Source Versions
-- **iOS 12.5.8** - iPad Air 1 - We will take the SEP + Battery and Button Drivers from it
+- **iOS 12.5.8 - iPad Air 1 - We will take the SEP + Battery and Button Drivers from it
   
-- **iPadOS 14.0** - iPad Mini 4 - We will take the Kernel from it
+- **iPadOS 14.0 - iPad Mini 4 - We will take the Kernel from it
   
-- **iPadOS 14.0** - iPad Air 2 - We will take the rest of the Drivers from it
+- **iPadOS 14.0 - iPad Air 2 - We will take the rest of the Drivers from it
 
 
 # Setup
@@ -65,10 +65,10 @@ Original: iOS 12.5.8
 # Extract the Kernel
 - Rename the IPSW to `.zip` and extract it
   
-- Extract the Kernel of **iPadOS 14.0** and put it in 2_Kernel
+- Extract the Kernel of iPadOS 14.0 and put it in 2_Kernel
 
   
-- Extract the Kernel of **iOS 12.5.8** for comparison
+- Extract the Kernel of iOS 12.5.8 for comparison
 
 # Modify the Kernel
 - Open Kernel files with Text Editor
@@ -85,12 +85,12 @@ Original: iOS 12.5.8
 - Edit RAM From 2 to 1
 
   
-- Save it in 2_Kernel / Kernel_Modified**
+- Save it in 2_Kernel / Kernel_Modified
 
 # SEP
-- Take SEP of **iOS 12.5.8** as it is, we won't touch it
+- Take SEP of iOS 12.5.8 as it is, we won't touch it
   
-- Put it in **3_SEP**
+- Put it in 3_SEP
 
 # Drivers
 - Take Display, Touch and Wi-Fi Drivers from iPadOS 14.0
@@ -112,7 +112,7 @@ Original: iOS 12.5.8
 - Copy Drivers from 4_Drivers and replace the old Drivers inside Build
 
   
-- Copy SEP from **3_SEP** and replace the SEP inside Build
+- Copy SEP from 3_SEP and replace the SEP inside Build
 
 
 - Select all files inside Build > Compress > Rename to `.ipsw`
