@@ -131,7 +131,8 @@ Original: iOS 12.5.8
 - iPad Air 1
 
 # Status
-✓ Experimental - Testing in January 7 Days Testing Plan - iPad Air 1
+
+Experimental - Not tested yet - iPad not available
 
 # Creator
 Hassan Mougib - 13 years old developer
@@ -139,4 +140,5 @@ Hassan Mougib - 13 years old developer
 Creator of H111-Browser
 
 # Warning
-This is experimental. Use at your own risk. Always backup your iPad first.
+
+This is experimental and NOT tested on a real device yet. Flashing a modified IPSW can brick your iPad permanently. Do not try this unless you understand the risk No download is provided here
