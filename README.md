@@ -17,16 +17,21 @@ Original: iOS 12.5.8
 
 # Device
 - Model: iPad Air 1
+  
 - Model number: A1474
+
+  
 - Chip: Apple A7
+
+  
 - RAM: 1GB
 
 # Source Versions
-- **iOS 12.5.8 - iPad Air 1 - We will take the SEP + Battery and Button Drivers from it
+- iOS 12.5.8 - iPad Air 1 - We will take the SEP + Battery and Button Drivers from it
   
-- **iPadOS 14.0 - iPad Mini 4 - We will take the Kernel from it
+- iPadOS 14.0 - iPad Mini 4 - We will take the Kernel from it
   
-- **iPadOS 14.0 - iPad Air 2 - We will take the rest of the Drivers from it
+- iPadOS 14.0 - iPad Air 2 - We will take the rest of the Drivers from it
 
 
 # Setup
