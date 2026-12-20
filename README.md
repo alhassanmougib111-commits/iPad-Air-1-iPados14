@@ -49,9 +49,9 @@ Original: iOS 12.5.8
 # Modify the Kernel
 - Open Kernel files with **Text Editor**
 - Take **iPadOS 14.0** Kernel and edit it:
-- Remove new chip support and add old chip support
+- Remove A8 chip support and add A7 chip support
 - Edit the Device Tree to accept the old device
-- Edit RAM to match old device
+- Edit RAM From 2 to 1
 - Save it in **2_Kernel / Kernel_Modified**
 - Write every edit in **Notes.txt**
 
