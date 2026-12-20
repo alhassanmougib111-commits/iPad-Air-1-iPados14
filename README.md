@@ -25,9 +25,8 @@ Original: iOS 12.5.8
 - **iPadOS 14.0** - Donor 1 - We will take the Kernel from it
 - **iPadOS 14.0** - Donor 2 - We will take the rest of the Drivers from it
 
-# Plan
 
-# 1 Setup
+# Setup
 - Create main folder: **Project**
 - Inside it, create 7 folders:
     - **1_Original_IPSW**
@@ -42,12 +41,12 @@ Original: iOS 12.5.8
 - Download **Flash Tool** + extraction tools `ipsw` and `img4`
 - Download **Text Editor**
 
-# 2 Extract the Kernel
+# Extract the Kernel
 - Rename the IPSW to `.zip` and extract it
 - Extract the Kernel of **iPadOS 14.0** and put it in **2_Kernel**
 - Extract the Kernel of **iOS 12.5.8** for comparison
 
-# 3 Modify the Kernel
+# Modify the Kernel
 - Open Kernel files with **Text Editor**
 - Take **iPadOS 14.0** Kernel and edit it:
 - Remove new chip support and add old chip support
@@ -56,17 +55,17 @@ Original: iOS 12.5.8
 - Save it in **2_Kernel / Kernel_Modified**
 - Write every edit in **Notes.txt**
 
-# 4 SEP
+# SEP
 - Take SEP of **iOS 12.5.8** as it is, we won't touch it
 - Put it in **3_SEP**
 
-# 5 Drivers
+# Drivers
 - Take Display, Touch and Wi-Fi Drivers from **iPadOS 14.0**
 - Take Battery and Button Drivers from **iOS 12.5.8**
 - Open them with **Text Editor** if they need editing
 - Put them in **4_Drivers**
 
-# 6 Build the IPSW
+# Build the IPSW
 - Copy IPSW of **iPadOS 14.0** from **1_Original_IPSW** and extract it inside **Build**
 - Copy the Modified Kernel from **2_Kernel / Kernel_Modified** and replace the old Kernel inside **Build**
 - Copy Drivers from **4_Drivers** and replace the old Drivers inside **Build**
@@ -84,6 +83,7 @@ Original: iOS 12.5.8
 
 # Creator
 Hassan Mougib - 13 years old developer
+
 Creator of H111-Browser
 
 # Warning
