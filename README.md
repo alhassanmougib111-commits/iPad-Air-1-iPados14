@@ -150,4 +150,4 @@ Experimental - Not tested yet - iPad not available
 This is experimental and NOT tested on a real device yet. Flashing a modified IPSW can brick your iPad permanently 
 
 
-Do not try this unless you understand the risk No download is provided here
+Do not try this unless you understand the risk
