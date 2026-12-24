@@ -143,6 +143,15 @@ Experimental - Not tested yet - iPad not available
 
 - Meta AI - AI Assistant
 
+## Support This Project
+
+If you find this project helpful and want to support ongoing development, you can send a contribution via InstaPay:
+
+
+ InstaPay Mobile Number: +20 1116647488 
+
+
+Thank you for your support
 
 
 # Warning
