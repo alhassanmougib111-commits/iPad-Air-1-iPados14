@@ -137,7 +137,7 @@ Original: iOS 12.5.8
 Experimental - Not tested yet - iPad not available
 
 # Creator & Contributors
-- Hassan Mougib - 13 years old developer
+- Hassan Mougib - 13 Years Old Developer And Creator
     
 - Yiğit Ocak - Contributor
 
