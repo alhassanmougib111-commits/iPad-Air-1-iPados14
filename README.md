@@ -1,4 +1,4 @@
-# iPad Air 1 iPadOS 14 🔥
+# iPad Air 1 iPadOS 14
 Experimental iPadOS 14 Port for iPad Air 1
 
 Made by Hassan Mougib and Meta AI
